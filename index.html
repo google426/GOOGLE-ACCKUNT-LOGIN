@@ -1586,11 +1586,16 @@
     <script type="module">
         // Optional Firebase v11.6.1 ESM SDK integration with safe fallback to localStorage
         try {
-            const [{ initializeApp, getApps, getApp }, authMod, fsMod] = await Promise.all([
-                import("https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js"),
-                import("https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js"),
-                import("https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js")
-            ]);
+            const firebaseConfig = {
+  apiKey: "AIzaSyA6CteU46NuyzwX0O__vGECTP5l1SdvdJI",
+  authDomain: "f5r5f-8532d.firebaseapp.com",
+  databaseURL: "https://f5r5f-8532d-default-rtdb.firebaseio.com",
+  projectId: "f5r5f-8532d",
+  storageBucket: "f5r5f-8532d.firebasestorage.app",
+  messagingSenderId: "1010381082925",
+  appId: "1:1010381082925:web:f56cb91b334af52636c3a4",
+  measurementId: "G-T3126B1159"
+};
 
             window.RateMeFirebaseSDK = {
                 initializeApp,
